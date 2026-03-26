@@ -1,0 +1,41 @@
+{
+  "name": "html2mk",
+  "version": "1.0.0",
+  "description": "CLI tool to convert HTML to Markdown",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "html2mk": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "html",
+    "markdown",
+    "converter",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "turndown": "^7.1.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/jsdom": "^28.0.1",
+    "@types/node": "^20.11.0",
+    "@types/turndown": "^5.0.6",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^10.1.8",
+    "jest": "^29.7.0",
+    "jsdom": "^29.0.1",
+    "linkedom": "^0.18.12",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.3.3",
+    "typescript-eslint": "^8.57.2"
+  }
+}
