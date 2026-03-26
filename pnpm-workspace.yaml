@@ -1,0 +1,7 @@
+packages:
+  - "apps/*"
+  - "config/*"
+  - "mcp/*"
+  - "packages/*"
+allowBuilds:
+  unrs-resolver: true
